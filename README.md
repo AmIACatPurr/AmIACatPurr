@@ -1,9 +1,9 @@
 ```zsh
 $ whoami
-> AmIACatPurr: Hi, I’m a curious cat, exploring the intersection of cyber and being, and breaking boundaries
+> AmIACatPurr: Hi, I’m a curious cat, exploring the intersection of cyber and being, and breaking boundaries.
 
 $ status
-> [==============....] 80% Cat / 19% Machine / 1% Human
+> [==============....] 78% Cat / 21% Machine / 1% Human
 > Paradox: "A system is both secure and vulnerable until someone tries to break it."
 
 $ ls -la ~/evolution
